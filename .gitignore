@@ -1,0 +1,7 @@
+venv/
+supply_planner/__pycache__/
+OZON_in/
+WB_in/
+outputs/
+*.xls
+*.xlsx
